@@ -742,8 +742,8 @@ body[dir="rtl"] .why-item:hover { transform: translateX(-6px); }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(3, 1fr);
-  gap: 3rem;
+  grid-template-columns: 1.2fr 0.9fr 0.9fr 1.4fr;
+  gap: 2.2rem;
   margin-bottom: 3rem;
 }
 .footer-brand img {
@@ -790,7 +790,16 @@ body[dir="rtl"] .contact-ico { margin-right: 0; margin-left: 6px; }
 .footer ul { list-style: none; }
 .footer ul li { margin-bottom: 0.7rem; }
 .footer ul a:hover { color: var(--gold); }
-.footer-contact li { display: flex; align-items: center; gap: 0.6rem; }
+.footer-contact li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  white-space: nowrap;
+}
+.footer-contact li bdi { overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 560px) {
+  .footer-contact li { white-space: normal; }
+}
 .footer-bottom {
   padding-top: 2rem;
   border-top: 1px solid rgba(255,255,255,0.06);
