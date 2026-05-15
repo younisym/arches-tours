@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arches Tours — Premium Travel Experiences | Egypt & Beyond</title>
+  <meta name="description" content="Premium travel experiences across Egypt and the world. Customized tours, handpicked hotels, airport meet & assist. Discover Egypt beyond expectations with Arches Tours." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =========== NAVBAR =========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="nav-logo" href="index.html" aria-label="Arches Tours">
+        <img src="images/logo.png" alt="Arches Tours" />
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#destinations" data-i18n="nav.destinations">Destinations</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" data-i18n="nav.switchLang" aria-label="Switch language">العربية</button>
+        <a class="nav-cta" href="booking.html" data-i18n="nav.bookNow">Book Now</a>
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#destinations" data-i18n="nav.destinations">Destinations</a>
+    <a href="#services" data-i18n="nav.services">Services</a>
+    <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="booking.html" data-i18n="nav.bookNow">Book Now</a>
+  </div>
+
+  <!-- =========== HERO =========== -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <span class="eyebrow" data-i18n="hero.eyebrow">Premium Travel Since 2018</span>
+      <h1 class="display-xl">
+        <span data-i18n="hero.titleLine1">Discover Egypt</span>
+        <span class="accent" data-i18n="hero.titleLine2">Beyond Expectations</span>
+      </h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Curated travel experiences crafted with precision, care, and a deep passion for unforgettable journeys across Egypt and the world.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#destinations" data-i18n="hero.btnExplore">Explore Destinations</a>
+        <a class="btn btn-outline" href="booking.html" data-i18n="hero.btnBook">Plan My Journey</a>
+      </div>
+    </div>
+    <div class="trust-bar">
+      <div class="container trust-track" id="trust-track"></div>
+    </div>
+  </section>
+
+  <!-- =========== ABOUT =========== -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img id="about-image" src="" alt="Egyptian temple" />
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow" data-i18n="about.eyebrow">Our Promise</span>
+        <h2 class="display-lg" data-i18n="about.title">Travel That Feels Effortless</h2>
+        <p data-i18n="about.subtitle">We believe exceptional travel begins long before you board the plane. Every detail — from your airport welcome to your final farewell — is handled with meticulous care.</p>
+        <div class="stats-row">
+          <div>
+            <div class="stat-num" data-i18n="about.stat1Num">5+</div>
+            <div class="stat-label" data-i18n="about.stat1Label">Years of Excellence</div>
+          </div>
+          <div>
+            <div class="stat-num" data-i18n="about.stat2Num">500+</div>
+            <div class="stat-label" data-i18n="about.stat2Label">Happy Travelers</div>
+          </div>
+        </div>
+        <ul class="feature-list">
+          <li>
+            <span class="feature-icon">✦</span>
+            <div>
+              <div class="feature-title" data-i18n="about.feature1Title">Personalized Planning</div>
+              <p class="feature-desc" data-i18n="about.feature1Desc">Every itinerary is crafted around your preferences, pace, and desires — never a one-size-fits-all template.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-icon">◈</span>
+            <div>
+              <div class="feature-title" data-i18n="about.feature2Title">Trusted Airport Assistance</div>
+              <p class="feature-desc" data-i18n="about.feature2Desc">From arrival to departure, our team ensures your transitions are smooth, comfortable and completely stress-free.</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-icon">◇</span>
+            <div>
+              <div class="feature-title" data-i18n="about.feature3Title">Handpicked Stays</div>
+              <p class="feature-desc" data-i18n="about.feature3Desc">We curate only the finest hotels that meet our standards — comfort, location, service quality, and character.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== DESTINATIONS =========== -->
+  <section class="section destinations-section" id="destinations">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="destinations.eyebrow">Where Will You Go?</span>
+        <h2 class="display-lg" data-i18n="destinations.title">Featured Destinations</h2>
+        <p data-i18n="destinations.subtitle">Six signature journeys to inspire your next adventure.</p>
+      </div>
+      <div class="dest-grid" id="destinations-grid"></div>
+    </div>
+  </section>
+
+  <!-- =========== SERVICES =========== -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="services.eyebrow">What We Offer</span>
+        <h2 class="display-lg" data-i18n="services.title">Complete Travel Services</h2>
+        <p data-i18n="services.subtitle">From your first inquiry to the moment you return home, every service is delivered with professionalism and warmth.</p>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- =========== REVIEWS =========== -->
+  <section class="section reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="reviews.eyebrow">Traveler Stories</span>
+        <h2 class="display-lg" data-i18n="reviews.title">What Our Guests Say</h2>
+      </div>
+      <div class="reviews-track" id="reviews-track"></div>
+      <div class="review-dots" id="review-dots"></div>
+    </div>
+  </section>
+
+  <!-- =========== WHY =========== -->
+  <section class="section why-section">
+    <div class="container why-grid">
+      <div class="why-image reveal">
+        <img id="why-image" src="" alt="Travel team" />
+      </div>
+      <div>
+        <div class="reveal" style="margin-bottom: 2rem">
+          <span class="eyebrow" data-i18n="why.eyebrow">Why Arches Tours</span>
+          <h2 class="display-lg" style="margin-top:.6rem" data-i18n="why.title">A Standard Above the Rest</h2>
+          <p class="muted" style="margin-top:.8rem" data-i18n="why.subtitle">We don't just plan trips. We craft experiences that leave a lasting impression on every traveler we serve.</p>
+        </div>
+        <div class="why-items" id="why-items"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== CTA =========== -->
+  <section class="cta-section" id="contact">
+    <div class="cta-bg"></div>
+    <div class="cta-overlay"></div>
+    <div class="container cta-inner reveal">
+      <span class="eyebrow" data-i18n="cta.eyebrow">Ready to Travel?</span>
+      <h2 class="display-lg" data-i18n="cta.title">Plan Your Next Journey With Arches Tours</h2>
+      <p data-i18n="cta.subtitle">Reach out on WhatsApp or fill out our booking form and our travel specialists will craft your perfect itinerary within hours — no obligation.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-gold" href="booking.html" data-i18n="cta.btnBook">Start Booking</a>
+        <a class="btn btn-whatsapp js-whatsapp" data-i18n="cta.btnWhatsapp">Chat on WhatsApp</a>
+      </div>
+      <div class="cta-contact">
+        <span>📞 <bdi>+20 108 080 0399</bdi></span>
+        <span>📞 <bdi>+20 110 410 6261</bdi></span>
+        <span>📧 <bdi>reservations.1@arches-tours.com</bdi></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Arches Tours" />
+          <p class="footer-tagline" data-i18n="footer.tagline">Premium travel experiences for international, African and Egyptian travelers.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/archestours" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/archestours" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+            <a class="js-whatsapp" aria-label="WhatsApp">w</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.destinations">Destinations</h4>
+          <ul>
+            <li><a href="destinations/egypt.html">Egypt</a></li>
+            <li><a href="destinations/istanbul.html">Istanbul</a></li>
+            <li><a href="destinations/dubai.html">Dubai</a></li>
+            <li><a href="destinations/nile-cruise.html">Nile Cruise</a></li>
+            <li><a href="destinations/sharm.html">Sharm El Sheikh</a></li>
+            <li><a href="destinations/honeymoon.html">Honeymoon</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.services">Services</h4>
+          <ul>
+            <li><a href="#services">Airport Meet & Assist</a></li>
+            <li><a href="#services">Hotels & Resorts</a></li>
+            <li><a href="#services">Private Transport</a></li>
+            <li><a href="#services">Custom Packages</a></li>
+            <li><a href="#services">Group Tours</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contact">Contact</h4>
+          <ul class="footer-contact">
+            <li>📞 <bdi>+20 108 080 0399</bdi></li>
+            <li>📞 <bdi>+20 110 410 6261</bdi></li>
+            <li>📧 <bdi>reservations.1@arches-tours.com</bdi></li>
+            <li>🌐 arches-tours.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Arches Tours — <span data-i18n="footer.rights">All rights reserved.</span></span>
+        <span data-i18n="footer.made">Premium Travel Experiences · Egypt & Beyond</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp float -->
+  <a class="wa-float" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.498 14.382c-.301-.15-1.767-.867-2.04-.966-.273-.101-.473-.15-.673.15-.197.295-.771.964-.944 1.162-.175.195-.349.21-.646.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.195 2.105 3.195 5.1 4.485.714.3 1.27.48 1.704.629.714.227 1.365.195 1.88.121.574-.091 1.767-.721 2.016-1.426.255-.705.255-1.29.18-1.425-.074-.135-.27-.21-.57-.345m-5.446 7.443h-.016c-1.77 0-3.524-.48-5.055-1.38l-.36-.214-3.75.975 1.005-3.645-.239-.375a9.869 9.869 0 0 1-1.516-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.885-9.883 9.885M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652a11.882 11.882 0 0 0 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896 0-3.176-1.24-6.165-3.495-8.411"/></svg>
+  </a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
