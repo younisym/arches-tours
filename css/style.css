@@ -766,6 +766,19 @@ body[dir="rtl"] .why-item:hover { transform: translateX(-6px); }
   transition: all .25s;
 }
 .footer-social a:hover { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+.footer-social a svg { width: 16px; height: 16px; display: block; }
+
+/* Small inline envelope SVG used in the footer contact list */
+.contact-ico {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 6px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+body[dir="rtl"] .contact-ico { margin-right: 0; margin-left: 6px; }
 .footer h4 {
   color: var(--cream);
   font-size: 0.78rem;
