@@ -123,7 +123,7 @@ const I18N = {
       btnWhatsapp: "Chat on WhatsApp",
     },
     footer: {
-      tagline: "Premium travel experiences for international, African and Egyptian travelers. Committed to making every journey extraordinary.",
+      tagline: "We craft premium travel experiences for travelers from all around the world — committed to making every journey extraordinary.",
       destinations: "Destinations",
       services: "Services",
       contact: "Contact",
@@ -291,7 +291,7 @@ const I18N = {
       btnWhatsapp: "تحدث على واتساب",
     },
     footer: {
-      tagline: "تجارب سياحية فاخرة للمسافرين الدوليين والأفارقة والمصريين. ملتزمون بجعل كل رحلة استثنائية.",
+      tagline: "نصمّم تجارب سياحية راقية لمسافرين من جميع أنحاء العالم — ملتزمون بجعل كل رحلة استثنائية.",
       destinations: "الوجهات",
       services: "الخدمات",
       contact: "تواصل",

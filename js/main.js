@@ -75,21 +75,44 @@ function mountCommon() {
     }
   }
 
-  // Mobile menu
+  // Mobile drawer (premium side panel) + legacy fallback to old .mobile-menu
   const toggle = document.querySelector(".menu-toggle");
-  const menu = document.querySelector(".mobile-menu");
-  if (toggle && menu) {
+  const drawer = document.querySelector(".mobile-drawer, .mobile-menu");
+  const closeBtn = document.querySelector(".drawer-close");
+  const backdrop = document.querySelector(".drawer-backdrop");
+
+  const closeDrawer = () => {
+    if (!drawer) return;
+    if (toggle) toggle.classList.remove("open");
+    drawer.classList.remove("open");
+    drawer.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+  const openDrawer = () => {
+    if (!drawer) return;
+    if (toggle) toggle.classList.add("open");
+    drawer.classList.add("open");
+    drawer.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+
+  if (toggle && drawer) {
     toggle.addEventListener("click", () => {
-      toggle.classList.toggle("open");
-      menu.classList.toggle("open");
-      document.body.style.overflow = menu.classList.contains("open") ? "hidden" : "";
+      drawer.classList.contains("open") ? closeDrawer() : openDrawer();
     });
-    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
-      toggle.classList.remove("open");
-      menu.classList.remove("open");
-      document.body.style.overflow = "";
-    }));
   }
+  if (closeBtn)  closeBtn.addEventListener("click", closeDrawer);
+  if (backdrop)  backdrop.addEventListener("click", closeDrawer);
+  if (drawer) {
+    // Close when clicking nav links (but NOT when clicking the lang toggle)
+    drawer.querySelectorAll(".drawer-nav a, .drawer-contact a").forEach(a => {
+      a.addEventListener("click", closeDrawer);
+    });
+  }
+  // ESC to close
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && drawer && drawer.classList.contains("open")) closeDrawer();
+  });
 
   // Language toggle
   document.querySelectorAll(".lang-btn").forEach(b => {
